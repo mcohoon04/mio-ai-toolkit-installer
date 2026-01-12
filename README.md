@@ -62,12 +62,16 @@ Open Claude Workspace and run these commands one at a time:
 **Mio AI Toolkit:**
 ```
 /plugin marketplace add mcohoon04/mio-ai-toolkit
+```
+```
 /plugin install mio-ai-toolkit@mio-ai-marketplace
 ```
 
 **Superpowers (Optional):**
 ```
 /plugin marketplace add obra/superpowers-marketplace
+```
+```
 /plugin install superpowers@superpowers-marketplace
 ```
 
