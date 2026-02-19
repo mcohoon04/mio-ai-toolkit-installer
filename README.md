@@ -26,7 +26,7 @@ Double-click "Claude Workspace" on your Desktop or Dock to start Claude Code.
 
 Your workspace is at `~/claude_workspace`.
 
-## Plugin Installation (Optional)
+## Plugin Installation
 
 To install the Mio AI Toolkit plugin, you'll need to set up SSH authentication with GitHub.
 
